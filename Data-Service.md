@@ -1,4 +1,3 @@
-# Data Service
 The Key to the Door of _APIs_. **Data Service** is a cleaner approach to using _APIs_ and retrieving data from a database or server _RESTfully_. This entry in the Wiki is meant to be used as a guide to using, and adding to, **Data Service** so that ALL of our _APIs_, both internal and external, can be used in the same fashion as well as communicate with each other if needed.
 ### _How Does It Work?_
 The **Data Service** is basically just `middleware` for **Redux** that intercepts each dispatched `action` before it gets to the _Reducer_. It works in a very similar style to a _Reducer_, and even looks the same. Once an `action` is fired by **Redux's** `dispatch` function, **Data Service** is handed this action to decide what to do with it.
